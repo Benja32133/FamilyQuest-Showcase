@@ -65,7 +65,10 @@ flowchart TD
 
 Explore the technical foundation of FamilyQuest:
 
-- [System Architecture](architecture/system-architecture.md) - Architecture, dependencies, application flow and technical decisions.
+| Documentation | Description |
+|---|---|
+| [System Architecture](architecture/system-architecture.md) | Software architecture, dependencies and application flows |
+| [Database Design](architecture/database-design.md) | Entity relationships, constraints, multi-tenancy and persistence |
 
 Additional documentation will be added as development progresses.
 
