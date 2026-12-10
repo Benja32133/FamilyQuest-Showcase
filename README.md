@@ -61,6 +61,14 @@ flowchart TD
     Infrastructure --> Database
 ```
 
+## Technical documentation
+
+Explore the technical foundation of FamilyQuest:
+
+- [System Architecture](architecture/system-architecture.md) - Architecture, dependencies, application flow and technical decisions.
+
+Additional documentation will be added as development progresses.
+
 ### Domain
 
 Contains domain entities, enums and core business concepts.
