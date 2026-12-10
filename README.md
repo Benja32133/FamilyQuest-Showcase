@@ -71,8 +71,9 @@ Explore the technical foundation of FamilyQuest:
 | [Database Design](architecture/database-design.md) | Entity relationships, constraints, multi-tenancy and persistence |
 | [Security Architecture](architecture/security.md) | Authentication, authorization, tenant isolation and audit logging |
 | [Testing Strategy](architecture/testing-strategy.md) | Automated testing, isolated SQL Server databases and security verification |
+| [Architectural Decisions](architecture/technical-decisions.md) | Technical decisions, alternatives, reasoning and trade-offs |
 
-Additional documentation will be added as development progresses.
+Documentation is maintained alongside the ongoing development of FamilyQuest.
 ### Domain
 
 Contains domain entities, enums and core business concepts.
