@@ -74,6 +74,22 @@ Explore the technical foundation of FamilyQuest:
 | [Architectural Decisions](architecture/technical-decisions.md) | Technical decisions, alternatives, reasoning and trade-offs |
 
 Documentation is maintained alongside the ongoing development of FamilyQuest.
+
+## Selected code examples
+
+Explore selected implementations from the FamilyQuest codebase.
+
+| Code example | Demonstrated skills |
+|---|---|
+| [Transactional Audit Logging](code-examples/TransactionalAuditLogging.cs) | EF Core, transactions and data integrity |
+| [Family Authorization](code-examples/FamilyAuthorization.cs) | LINQ, authorization and tenant isolation |
+| [Family Authorization Tests](code-examples/FamilyAuthorizationTests.cs) | xUnit, integration testing and security |
+| [Test Database Infrastructure](code-examples/TestDatabase.cs) | SQL Server, migrations and asynchronous resource management |
+
+[Explore all code examples](code-examples/README.md)
+
+The examples are selected excerpts from the actual application.
+The complete source code is maintained in a private repository.
 ### Domain
 
 Contains domain entities, enums and core business concepts.
