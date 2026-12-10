@@ -230,6 +230,16 @@ Screenshots will be added as development progresses.
 - [ ] Production security hardening
 - [ ] Public demonstration environment
 
+## Development history
+
+FamilyQuest is developed incrementally through structured development milestones.
+
+The project maintains a changelog documenting implemented functionality, architectural improvements, security enhancements and upcoming development priorities.
+
+[View the full changelog](CHANGELOG.md)
+
+The application is currently in pre-release development.
+
 ## Development philosophy
 
 The project is developed incrementally with an emphasis on:
