@@ -70,6 +70,7 @@ Explore the technical foundation of FamilyQuest:
 | [System Architecture](architecture/system-architecture.md) | Software architecture, dependencies and application flows |
 | [Database Design](architecture/database-design.md) | Entity relationships, constraints, multi-tenancy and persistence |
 | [Security Architecture](architecture/security.md) | Authentication, authorization, tenant isolation and audit logging |
+| [Testing Strategy](architecture/testing-strategy.md) | Automated testing, isolated SQL Server databases and security verification |
 
 Additional documentation will be added as development progresses.
 ### Domain
