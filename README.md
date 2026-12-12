@@ -64,6 +64,7 @@ FamilyQuest er derfor både et produkt, jeg ønsker at udvikle, og et projekt, h
 
 - Backend- og full stack-udvikling
 - C# og .NET
+- Blazor
 - Softwarearkitektur
 - Databasedesign og SQL
 - Integrationer og forretningslogik
@@ -72,7 +73,6 @@ FamilyQuest er derfor både et produkt, jeg ønsker at udvikle, og et projekt, h
 - Umbraco
 - HTML
 - Hjemmesider
-
 ---
 
 ## 🛠️ Teknologier
