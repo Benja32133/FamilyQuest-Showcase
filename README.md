@@ -69,6 +69,9 @@ FamilyQuest er derfor både et produkt, jeg ønsker at udvikle, og et projekt, h
 - Integrationer og forretningslogik
 - Sikkerhed og adgangskontrol
 - Automatiseret test og kvalitetssikring
+- Umbraco
+- HTML
+- Hjemmesider
 
 ---
 
